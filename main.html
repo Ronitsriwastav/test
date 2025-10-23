@@ -1,0 +1,90 @@
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title></title>
+</head>
+<body>
+ <body style="background-color: cornsilk;"></body> 
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+ margin: 0;
+ font-family: "Lato", sans-serif;
+}
+
+.sidebar {
+ margin: 0;
+ padding: 0;
+ width: 200px;
+ background-color: #f1f1f1;
+ position: fixed;
+ height: 100%;
+ overflow: auto;
+}
+
+.sidebar a {
+ display: block;
+ color: rgb(28, 248, 8);
+ padding: 16px;
+ text-decoration: none;
+}
+ 
+.sidebar a.active {
+ background-color: #f346b9;
+ color: white;
+}
+
+.sidebar a:hover:not(.active) {
+ background-color: #f05454;
+ color: white;
+}
+
+div.content {
+ margin-left: 200px;
+ padding: 1px 16px;
+ height: 1000px;
+}
+
+@media screen and (max-width: 700px) {
+ .sidebar {
+ width: 100%;
+ height: auto;
+ position: relative;
+ }
+ .sidebar a {float: left;}
+ div.content {margin-left: 0;}
+}
+
+@media screen and (max-width: 400px) {
+ .sidebar a {
+ text-align: center;
+ float: none;
+ }
+}
+</style>
+</head>
+<body>
+
+<div class="sidebar">
+ <a class="active" href="#home">Home</a>
+ <a href=https://www.bing.com/search?pglt=41&q=celebrities&cvid=3a323f9bc9b64092a3d27d9fa28edeeb&gs_lcrp=EgZjaHJvbWUqBggAEAAYQDIGCAAQABhAMgYIARAAGEAyBggCEAAYQDIGCAMQABhAMgYIBBAAGEAyBggFEAAYQDIGCAYQABhAMgYIBxAAGEAyBggIEAAYQNIBCDk3NTBqMGoxqAIAsAIA&FORM=ANNTA1&PC=U531">Topic1</a>
+ <a href="https://www.bing.com/search?q=foods&cvid=b129ff7ec37d4019a25ebdbddbc4920f&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIGCAEQABhAMgYIAhAAGEAyBggDEAAYQDIGCAQQABhAMgYIBRAAGEAyBggGEAAYQDIGCAcQABhAMgYICBAAGEDSAQgyMjY5ajBqOagCALACAA&FORM=ANAB01&PC=U531">Topic2</a>
+ <a href="https://www.bing.com/search?q=fashion&qs=n&form=QBRE&sp=-1&ghc=1&lq=0&pq=fashion&sc=11-7&sk=&cvid=87A556DB9CAD459198998D81AF52D47D&ghsh=0&ghacc=0&ghpl=">Topic3</a>
+</div>
+
+<div class="content">
+ <h4>Introduction Meeting</h4>
+ <p>Hello everyone and thanks for joining the meeting, Im Student .</p>
+ <p>and i appreciate everyone puctuality in joining this meeting.We have a lot to cover today,so we really should begin.</p>
+ 
+</div>
+
+</body>
+</html>
